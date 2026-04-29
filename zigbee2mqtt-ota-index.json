@@ -1,0 +1,16 @@
+[
+  {
+    "fileName": "zigbee_macropad_mvp-0x0102000A.ota",
+    "fileVersion": 16908298,
+    "fileSize": 642094,
+    "url": "https://raw.githubusercontent.com/nikopol666/Zigbee-Macropad-OTA-only/main/firmware/zigbee_macropad_mvp-0x0102000A.ota",
+    "imageType": 4113,
+    "manufacturerCode": 4891,
+    "sha512": "3e0b6fafa81e9497ce8348b53a36c1d6388c9d40154b3084f0d90b988f6358c2227cf31fe87bb35b9fadc6e8ff723007fbe07612dc40e2a15f116bdcf20b4e89",
+    "otaHeaderString": "MACROPAD_MATRIX_TEST_V1_2",
+    "modelId": "MACROPAD_MATRIX_TEST_V1_2",
+    "manufacturerName": [
+      "STARKYDIY"
+    ]
+  }
+]
