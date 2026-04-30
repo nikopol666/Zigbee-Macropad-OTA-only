@@ -1,19 +1,30 @@
 [
   {
-    "fileName": "zigbee_macropad_mvp-0x0102000C.ota",
-    "fileVersion": 16908300,
+    "fileName": "zigbee_macropad_mvp-0x0102000D.ota",
+    "fileVersion": 16908301,
     "fileSize": 642430,
-    "url": "https://raw.githubusercontent.com/nikopol666/Zigbee-Macropad-OTA-only/main/firmware/zigbee_macropad_mvp-0x0102000C.ota",
+    "url": "https://raw.githubusercontent.com/nikopol666/Zigbee-Macropad-OTA-only/main/firmware/zigbee_macropad_mvp-0x0102000D.ota",
     "imageType": 4113,
     "manufacturerCode": 4891,
-    "sha512": "a3b39fbb8425a195024237b0ec4d0ac2587ba632c9cfc38b06369fb440ce59b1df6f02636ecc595e44ecb5d7900832054644df77febc04d9e30f9608727524d1",
+    "sha512": "49d0fbe1a10ec8002fdf5c3c677e30e7999f155d8c5dcd93c071dcf8d4b2d900207ac0461ef678dea6fcc4545641ff081cf81b354bfc8300ad262063ce98a92d",
     "otaHeaderString": "MACROPAD_MATRIX_TEST_V1_2",
-    "modelId": [
-      "MACROPAD_MATRIX_TEST",
-      "MACROPAD_MATRIX_TEST_V1_2"
-    ],
     "manufacturerName": [
       "STARKYDIY"
-    ]
+    ],
+    "modelId": "MACROPAD_MATRIX_TEST"
+  },
+  {
+    "fileName": "zigbee_macropad_mvp-0x0102000D.ota",
+    "fileVersion": 16908301,
+    "fileSize": 642430,
+    "url": "https://raw.githubusercontent.com/nikopol666/Zigbee-Macropad-OTA-only/main/firmware/zigbee_macropad_mvp-0x0102000D.ota",
+    "imageType": 4113,
+    "manufacturerCode": 4891,
+    "sha512": "49d0fbe1a10ec8002fdf5c3c677e30e7999f155d8c5dcd93c071dcf8d4b2d900207ac0461ef678dea6fcc4545641ff081cf81b354bfc8300ad262063ce98a92d",
+    "otaHeaderString": "MACROPAD_MATRIX_TEST_V1_2",
+    "manufacturerName": [
+      "STARKYDIY"
+    ],
+    "modelId": "MACROPAD_MATRIX_TEST_V1_2"
   }
 ]
